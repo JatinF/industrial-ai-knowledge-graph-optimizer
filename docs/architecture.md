@@ -6,15 +6,7 @@ The measured system is one Python 3.12 process. It keeps an operational graph in
 
 ## Flow
 
-```mermaid
-flowchart LR
-  observeNode[Observe evt-1001]
-  contextNode[Name CO-2001]
-  solverNode[CP-SAT allocation]
-  checkNode[Recompute constraints]
-  holdNode[REQUIRES_APPROVAL]
-  observeNode --> contextNode --> solverNode --> checkNode --> holdNode
-```
+![Decision path: observe the failure, name CO-2001 from the graph, CP-SAT allocation, recompute constraints, hold at REQUIRES_APPROVAL for a different approver.](diagrams/sketch-decision-path.svg)
 
 The demo stops at the hold. An approved execute is a later call, and the demo does not make it.
 
