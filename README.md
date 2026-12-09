@@ -212,6 +212,8 @@ A plan response includes the snapshot revision, solver status, objective, unmet 
 - PRESS-220 and SEAL-KIT-220 also appear as synthetic identifiers in the public repository `industrial-ai-solutions-architecture`. This repository does not import that package.
 - Gremlin and JanusGraph are not implemented.
 - There is no screen recording.
+- This repository was written in a Grok Build session. The note is [docs/ai-sdlc.md](docs/ai-sdlc.md).
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh. See [LICENSE](LICENSE).
