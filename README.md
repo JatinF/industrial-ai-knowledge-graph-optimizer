@@ -214,6 +214,16 @@ A plan response includes the snapshot revision, solver status, objective, unmet 
 - There is no screen recording.
 - This repository was written in a Grok Build session. The note is [docs/ai-sdlc.md](docs/ai-sdlc.md).
 
+### To reach GO
+
+Each item is a gate this repository has not passed yet. Tick it only with a recorded run.
+
+- [ ] Connect Neo4j, Kafka and PostgreSQL through the local-URL adapters.
+- [ ] Solve the stretch sizes, including 10,000 orders.
+- [ ] Replace the in-process lock with a distributed lock.
+- [ ] Export metrics through OpenTelemetry to Grafana.
+- [ ] Record a screen walkthrough.
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh. See [LICENSE](LICENSE).
