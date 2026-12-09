@@ -1,4 +1,4 @@
-// Generated from the deterministic catalog. Identifiers are synthetic.
+// Identifiers are synthetic.
 // The Neo4j driver path uses parameters. This file is the shell form.
 MERGE (:Factory {id: 'PLANT-A', cost_per_unit: 3, location: 'harbor', source_system: 'synthetic-erp', status: 'UP'});
 MERGE (:Factory {id: 'PLANT-B', cost_per_unit: 2, location: 'inland', source_system: 'synthetic-erp', status: 'UP'});

@@ -23,7 +23,7 @@ def _literal(value: object) -> str:
 
 def to_cypher(graph: OperationalGraph) -> str:
     lines = [
-        "// Generated from the deterministic catalog. Identifiers are synthetic.",
+        "// Identifiers are synthetic.",
         "// The Neo4j driver path uses parameters. This file is the shell form.",
     ]
     for node in graph.nodes():
