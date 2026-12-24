@@ -1,0 +1,24 @@
+# Contributing
+
+## Checks
+
+CI runs these commands, among others. Run them before you open a pull request:
+
+```bash
+python -m pip install -e ".[dev]"
+ruff check src tests scripts
+mypy
+python -m pytest
+python -m pip install -e ".[dev,postgres]"
+python -m pytest tests/integration/test_live_adapters.py
+```
+
+## Changes
+
+- Keep a pull request to one change, and add a test for new behavior.
+- Report only results you ran. Say which command produced a number, and mark anything that was not run.
+- Do not commit secrets, customer data or real personal data.
+
+## Diagrams
+
+Edit the specs in `docs/diagrams/draw.py` and run `python docs/diagrams/draw.py`. Do not edit the generated `sketch-*.svg` files by hand.

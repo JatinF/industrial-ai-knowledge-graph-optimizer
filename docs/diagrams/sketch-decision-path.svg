@@ -50,8 +50,8 @@
 <path d="M648.3,205.7 Q607.9,242.2 568.6,279.8 M648.9,205.6 Q608.0,242.6 568.0,280.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="True" opacity="1.0"/>
 <path d="M572.8,267.9 Q570.3,274.3 567.8,280.6 M572.9,267.8 Q570.5,274.2 568.1,280.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M580.8,276.4 Q574.6,278.4 568.4,280.4 M580.8,276.4 Q574.2,278.1 567.6,279.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1133.3,205.9 Q1058.5,243.4 983.3,280.0 M1133.8,205.5 Q1059.4,243.9 984.1,280.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M992.2,270.1 Q988.2,275.1 984.2,280.0 M991.7,270.4 Q987.8,275.2 983.9,280.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1135.1,205.9 Q1059.4,243.4 983.3,280.0 M1135.6,205.5 Q1060.3,243.9 984.1,280.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M992.2,270.2 Q988.2,275.1 984.2,280.0 M991.7,270.4 Q987.8,275.3 983.9,280.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M996.6,279.7 Q990.0,280.1 983.5,280.5 M997.2,279.9 Q990.4,280.1 983.6,280.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="40.0" y="419.0" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">No language model is in the decision path. Forecasting is advisory only.</text>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">From a machine failure to a held plan</text>
